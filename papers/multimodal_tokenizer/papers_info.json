@@ -1,0 +1,115 @@
+{
+  "2008.13369v1": {
+    "title": "Introducing Representations of Facial Affect in Automated Multimodal Deception Detection",
+    "authors": [
+      "Leena Mathur",
+      "Maja J Matari\u0107"
+    ],
+    "summary": "Automated deception detection systems can enhance health, justice, and security in society by helping humans detect deceivers in high-stakes situations across medical and legal domains, among others. This paper presents a novel analysis of the discriminative power of dimensional representations of facial affect for automated deception detection, along with interpretable features from visual, vocal, and verbal modalities. We used a video dataset of people communicating truthfully or deceptively in real-world, high-stakes courtroom situations. We leveraged recent advances in automated emotion recognition in-the-wild by implementing a state-of-the-art deep neural network trained on the Aff-Wild database to extract continuous representations of facial valence and facial arousal from speakers. We experimented with unimodal Support Vector Machines (SVM) and SVM-based multimodal fusion methods to identify effective features, modalities, and modeling approaches for detecting deception. Unimodal models trained on facial affect achieved an AUC of 80%, and facial affect contributed towards the highest-performing multimodal approach (adaptive boosting) that achieved an AUC of 91% when tested on speakers who were not part of training sets. This approach achieved a higher AUC than existing automated machine learning approaches that used interpretable visual, vocal, and verbal features to detect deception in this dataset, but did not use facial affect. Across all videos, deceptive and truthful speakers exhibited significant differences in facial valence and facial arousal, contributing computational support to existing psychological theories on affect and deception. The demonstrated importance of facial affect in our models informs and motivates the future development of automated, affect-aware machine learning approaches for modeling and detecting deception and other social behaviors in-the-wild.",
+    "pdf_url": "https://arxiv.org/pdf/2008.13369v1",
+    "published": "2020-08-31"
+  },
+  "2505.18819v1": {
+    "title": "Self-Supervised and Generalizable Tokenization for CLIP-Based 3D Understanding",
+    "authors": [
+      "Guofeng Mei",
+      "Bin Ren",
+      "Juan Liu",
+      "Luigi Riz",
+      "Xiaoshui Huang",
+      "Xu Zheng",
+      "Yongshun Gong",
+      "Ming-Hsuan Yang",
+      "Nicu Sebe",
+      "Fabio Poiesi"
+    ],
+    "summary": "Vision-language models like CLIP can offer a promising foundation for 3D scene understanding when extended with 3D tokenizers. However, standard approaches, such as k-nearest neighbor or radius-based tokenization, struggle with cross-domain generalization due to sensitivity to dataset-specific spatial scales. We present a universal 3D tokenizer designed for scale-invariant representation learning with a frozen CLIP backbone. We show that combining superpoint-based grouping with coordinate scale normalization consistently outperforms conventional methods through extensive experimental analysis. Specifically, we introduce S4Token, a tokenization pipeline that produces semantically-informed tokens regardless of scene scale. Our tokenizer is trained without annotations using masked point modeling and clustering-based objectives, along with cross-modal distillation to align 3D tokens with 2D multi-view image features. For dense prediction tasks, we propose a superpoint-level feature propagation module to recover point-level detail from sparse tokens.",
+    "pdf_url": "https://arxiv.org/pdf/2505.18819v1",
+    "published": "2025-05-24"
+  },
+  "2412.18619v2": {
+    "title": "Next Token Prediction Towards Multimodal Intelligence: A Comprehensive Survey",
+    "authors": [
+      "Liang Chen",
+      "Zekun Wang",
+      "Shuhuai Ren",
+      "Lei Li",
+      "Haozhe Zhao",
+      "Yunshui Li",
+      "Zefan Cai",
+      "Hongcheng Guo",
+      "Lei Zhang",
+      "Yizhe Xiong",
+      "Yichi Zhang",
+      "Ruoyu Wu",
+      "Qingxiu Dong",
+      "Ge Zhang",
+      "Jian Yang",
+      "Lingwei Meng",
+      "Shujie Hu",
+      "Yulong Chen",
+      "Junyang Lin",
+      "Shuai Bai",
+      "Andreas Vlachos",
+      "Xu Tan",
+      "Minjia Zhang",
+      "Wen Xiao",
+      "Aaron Yee",
+      "Tianyu Liu",
+      "Baobao Chang"
+    ],
+    "summary": "Building on the foundations of language modeling in natural language processing, Next Token Prediction (NTP) has evolved into a versatile training objective for machine learning tasks across various modalities, achieving considerable success. As Large Language Models (LLMs) have advanced to unify understanding and generation tasks within the textual modality, recent research has shown that tasks from different modalities can also be effectively encapsulated within the NTP framework, transforming the multimodal information into tokens and predict the next one given the context. This survey introduces a comprehensive taxonomy that unifies both understanding and generation within multimodal learning through the lens of NTP. The proposed taxonomy covers five key aspects: Multimodal tokenization, MMNTP model architectures, unified task representation, datasets \\& evaluation, and open challenges. This new taxonomy aims to aid researchers in their exploration of multimodal intelligence. An associated GitHub repository collecting the latest papers and repos is available at https://github.com/LMM101/Awesome-Multimodal-Next-Token-Prediction",
+    "pdf_url": "https://arxiv.org/pdf/2412.18619v2",
+    "published": "2024-12-16"
+  },
+  "2507.04559v1": {
+    "title": "MambaVideo for Discrete Video Tokenization with Channel-Split Quantization",
+    "authors": [
+      "Dawit Mureja Argaw",
+      "Xian Liu",
+      "Joon Son Chung",
+      "Ming-Yu Liu",
+      "Fitsum Reda"
+    ],
+    "summary": "Discrete video tokenization is essential for efficient autoregressive generative modeling due to the high dimensionality of video data. This work introduces a state-of-the-art discrete video tokenizer with two key contributions. First, we propose a novel Mamba-based encoder-decoder architecture that overcomes the limitations of previous sequencebased tokenizers. Second, we introduce a new quantization scheme, channel-split quantization, which significantly enhances the representational power of quantized latents while preserving the token count. Our model sets a new state-of-the-art, outperforming both causal 3D convolutionbased and Transformer-based approaches across multiple datasets. Experimental results further demonstrate its robustness as a tokenizer for autoregressive video generation.",
+    "pdf_url": "https://arxiv.org/pdf/2507.04559v1",
+    "published": "2025-07-06"
+  },
+  "2412.02527v1": {
+    "title": "The Multimodal Universe: Enabling Large-Scale Machine Learning with 100TB of Astronomical Scientific Data",
+    "authors": [
+      "The Multimodal Universe Collaboration",
+      "Jeroen Audenaert",
+      "Micah Bowles",
+      "Benjamin M. Boyd",
+      "David Chemaly",
+      "Brian Cherinka",
+      "Ioana Ciuc\u0103",
+      "Miles Cranmer",
+      "Aaron Do",
+      "Matthew Grayling",
+      "Erin E. Hayes",
+      "Tom Hehir",
+      "Shirley Ho",
+      "Marc Huertas-Company",
+      "Kartheik G. Iyer",
+      "Maja Jablonska",
+      "Francois Lanusse",
+      "Henry W. Leung",
+      "Kaisey Mandel",
+      "Juan Rafael Mart\u00ednez-Galarza",
+      "Peter Melchior",
+      "Lucas Meyer",
+      "Liam H. Parker",
+      "Helen Qu",
+      "Jeff Shen",
+      "Michael J. Smith",
+      "Connor Stone",
+      "Mike Walmsley",
+      "John F. Wu"
+    ],
+    "summary": "We present the MULTIMODAL UNIVERSE, a large-scale multimodal dataset of scientific astronomical data, compiled specifically to facilitate machine learning research. Overall, the MULTIMODAL UNIVERSE contains hundreds of millions of astronomical observations, constituting 100\\,TB of multi-channel and hyper-spectral images, spectra, multivariate time series, as well as a wide variety of associated scientific measurements and \"metadata\". In addition, we include a range of benchmark tasks representative of standard practices for machine learning methods in astrophysics. This massive dataset will enable the development of large multi-modal models specifically targeted towards scientific applications. All codes used to compile the MULTIMODAL UNIVERSE and a description of how to access the data is available at https://github.com/MultimodalUniverse/MultimodalUniverse",
+    "pdf_url": "https://arxiv.org/pdf/2412.02527v1",
+    "published": "2024-12-03"
+  }
+}
